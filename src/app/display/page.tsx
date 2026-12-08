@@ -194,16 +194,9 @@ export default function DisplayPage() {
           animation: fade-in 0.5s ease-out;
         }
         .text-outline {
-          -webkit-text-stroke: 3px #000;
-          text-shadow:
-            3px 3px 0 #000,
-            -3px -3px 0 #000,
-            3px -3px 0 #000,
-            -3px 3px 0 #000,
-            3px 0 0 #000,
-            -3px 0 0 #000,
-            0 3px 0 #000,
-            0 -3px 0 #000;
+          -webkit-text-stroke: 6px #000;
+          paint-order: stroke fill;
+          text-shadow: none;
         }
         .snowflakes {
           position: fixed;
